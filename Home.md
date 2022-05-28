@@ -1,7 +1,7 @@
 
 ## Sketch File<br>
-![](https://user-images.githubusercontent.com/74779311/170815452-5b8673e6-c540-4301-8f4b-87919bc24626.png)
-![s](https://user-images.githubusercontent.com/74779311/170815451-f182ce1c-25fe-4ce5-9f60-4ef25d1a154b.png)
+![](https://user-images.githubusercontent.com/74779311/170815547-0c3d19a6-e180-465b-8b89-f35f90024ae5.png)
+![s](https://user-images.githubusercontent.com/74779311/170815549-e0e8a515-9754-491a-a558-ab0d1774567d.png)
 https://drive.google.com/file/d/1NiXib405_XwdZ2Kqimh7WWJ8McTklsDo/view?usp=sharing<br>
 
 ## 3d Object File<br>
