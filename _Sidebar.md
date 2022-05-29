@@ -5,6 +5,7 @@
       <li><a href="">사용한 기술</a></li>
       <li><a href="">주요 특징</a></li>
       <li><a href="">API</a></li>
+      <li><a href="">Files</a></li>
       <li><a href="">마케팅 요소</a></li>
       <li><a href="">팀원 정보</a></li>
    </ul>
