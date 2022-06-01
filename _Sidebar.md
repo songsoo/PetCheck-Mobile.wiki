@@ -1,5 +1,5 @@
 <h1><a href="https://github.com/songsoo/petchecking/wiki">HOME</a></h1>
-<h1> Project 내용 </h1>
+<h1> Project Description </h1>
    <ul>
         <li><a href="https://github.com/songsoo/PetCheck-Mobile/wiki/%ED%8A%B9%EC%A7%95">주요 특징</a></li>
       <li><a href="https://github.com/songsoo/PetCheck-Mobile/wiki/API">API</a></li>
