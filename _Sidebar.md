@@ -1,7 +1,7 @@
 <h1><a href="https://github.com/songsoo/petchecking/wiki">HOME</a></h1>
 <h1> Project Description </h1>
    <ul>
-        <li><a href="https://github.com/songsoo/PetCheck-Mobile/wiki/%ED%8A%B9%EC%A7%95">Key Features</a></li>
+        <li><a href="https://github.com/songsoo/PetCheck-Mobile/wiki/Key-Feature">Key Features</a></li>
       <li><a href="https://github.com/songsoo/PetCheck-Mobile/wiki/API">API</a></li>
       <li><a href="https://github.com/songsoo/PetCheck-Mobile/wiki/Files">Files</a></li>
       <li><a href="https://github.com/songsoo/PetCheck-Mobile/wiki/%EB%A7%88%EC%BC%80%ED%8C%85">Marketing Plans</a></li>
