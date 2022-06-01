@@ -17,6 +17,7 @@
 > #### When Bluetooth is disconnected<br>
 > Disconnection information is provided by a push notification to notify the user that the Bluetooth connection has been disconnected when the Bluetooth connection is disconnected.<br>
 > ![](https://user-images.githubusercontent.com/74779311/171415115-f28bb080-008a-45e6-9a31-623c6759902d.png)
+## Community (Share Walking Route)
 > #### Recording Walking Route<br>
 > It tracks the GPS of the smartphone, draws the route, and calculates the distance of the route <br>
 > If you find a hazardous area or a defecation envelope, you can display it on the map<br>
